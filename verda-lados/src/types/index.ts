@@ -1,0 +1,1 @@
+export type Sabor = 'chocolate' | 'vainilla';

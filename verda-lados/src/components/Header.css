@@ -1,0 +1,46 @@
+/*
+  Estilos para el contenedor principal del header
+*/
+.main-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  color: #333;
+  z-index: 20;
+  font-family: 'Poppins', sans-serif;
+}
+
+/*
+  Estilos para el logo
+*/
+.logo a {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: #333;
+}
+
+/*
+  Estilos para la barra de navegación
+*/
+.main-header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.main-header nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-size: 1.1rem;
+  transition: color 0.3s ease-in-out;
+}
+
+.main-header nav ul li a:hover {
+  color: #555;
+}

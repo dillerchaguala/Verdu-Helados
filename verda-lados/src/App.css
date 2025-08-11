@@ -1,0 +1,193 @@
+
+/*
+  Reseteo de CSS global para eliminar márgenes y paddings por defecto.
+*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+/*
+  Contenedor principal de la página, para envolver todo.
+*/
+.main-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/*
+  Capa de superposición para los elementos de texto y UI.
+*/
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  color: #333;
+  z-index: 10;
+  pointer-events: none;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  padding-top: 15vh;
+}
+
+/*
+  Contenedor del título principal y subtítulo.
+*/
+.main-info {
+  margin-bottom: 30px;
+}
+
+.main-info h1 {
+  font-size: 4rem;
+  margin: 0;
+  padding: 0;
+}
+
+.main-info p {
+  font-size: 1.5rem;
+  margin-top: 10px;
+  padding: 0;
+}
+
+/*
+  Estilos para la sección de descripción del sabor.
+*/
+.sabor-info {
+  text-align: left;
+  position: absolute;
+  left: 60%;
+  top: 50%;
+  transform: translateY(-50%);
+  margin: 20px 0;
+  padding: 0 20px;
+  pointer-events: none;
+  max-width: 500px;
+}
+
+.sabor-info h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.sabor-info p {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+/*
+  Estilos para el menú de botones en la parte inferior.
+*/
+.sabor-menu-bottom {
+  position: absolute;
+  bottom: 17vh;
+  left: 48.7%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 90px;
+  pointer-events: all;
+  z-index: 10;
+}
+
+/*
+  Estilos de los botones individuales.
+*/
+.sabor-menu-bottom button {
+  padding: 10px 20px;
+  height: 100%;
+  border-radius: 50px;
+  border: 2px solid #333;
+  background-color: transparent;
+  color: #333;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.sabor-menu-bottom button:hover {
+  background-color: #333;
+  color: #e0f7fa;
+  transform: translateY(-2px);
+}
+
+/*
+  Estilos para personalizar la barra de desplazamiento.
+*/
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #a8a8a8;
+  border-radius: 4px;
+}
+
+/*
+  Estilos para dispositivos móviles (ancho máximo de 768px)
+*/
+@media (max-width: 768px) {
+  .overlay {
+    padding-top: 10vh;
+  }
+
+  .main-info h1 {
+    font-size: 2.5rem; /* Reducimos el tamaño del título principal */
+  }
+
+  .main-info p {
+    font-size: 1.2rem; /* Reducimos el tamaño del subtítulo */
+  }
+  
+  .sabor-info {
+    position: static; /* Quitamos el posicionamiento absoluto */
+    max-width: 90%;
+    margin-top: 20px;
+    left: auto;
+    top: auto;
+    transform: none; /* Quitamos la transformación */
+  }
+
+  .sabor-info h2 {
+    font-size: 1.8rem;
+  }
+
+  .sabor-info p {
+    font-size: 1rem;
+  }
+
+  .sabor-menu-bottom {
+    position: static; /* Quitamos el posicionamiento absoluto */
+    display: flex;
+    flex-direction: column; /* Apilamos los botones verticalmente */
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    left: auto;
+    transform: none; /* Quitamos la transformación */
+  }
+
+  .sabor-menu-bottom button {
+    width: 80%; /* Hacemos los botones más anchos */
+  }
+}
